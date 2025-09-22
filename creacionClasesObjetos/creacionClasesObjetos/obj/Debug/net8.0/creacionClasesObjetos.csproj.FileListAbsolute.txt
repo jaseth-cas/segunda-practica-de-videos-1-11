@@ -1,0 +1,14 @@
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\creacionClasesObjetos\creacionClasesObjetos\bin\Debug\net8.0\creacionClasesObjetos.exe
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\creacionClasesObjetos\creacionClasesObjetos\bin\Debug\net8.0\creacionClasesObjetos.deps.json
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\creacionClasesObjetos\creacionClasesObjetos\bin\Debug\net8.0\creacionClasesObjetos.runtimeconfig.json
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\creacionClasesObjetos\creacionClasesObjetos\bin\Debug\net8.0\creacionClasesObjetos.dll
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\creacionClasesObjetos\creacionClasesObjetos\bin\Debug\net8.0\creacionClasesObjetos.pdb
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\creacionClasesObjetos\creacionClasesObjetos\obj\Debug\net8.0\creacionClasesObjetos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\creacionClasesObjetos\creacionClasesObjetos\obj\Debug\net8.0\creacionClasesObjetos.AssemblyInfoInputs.cache
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\creacionClasesObjetos\creacionClasesObjetos\obj\Debug\net8.0\creacionClasesObjetos.AssemblyInfo.cs
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\creacionClasesObjetos\creacionClasesObjetos\obj\Debug\net8.0\creacionClasesObjetos.csproj.CoreCompileInputs.cache
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\creacionClasesObjetos\creacionClasesObjetos\obj\Debug\net8.0\creacionClasesObjetos.dll
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\creacionClasesObjetos\creacionClasesObjetos\obj\Debug\net8.0\refint\creacionClasesObjetos.dll
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\creacionClasesObjetos\creacionClasesObjetos\obj\Debug\net8.0\creacionClasesObjetos.pdb
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\creacionClasesObjetos\creacionClasesObjetos\obj\Debug\net8.0\creacionClasesObjetos.genruntimeconfig.cache
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\creacionClasesObjetos\creacionClasesObjetos\obj\Debug\net8.0\ref\creacionClasesObjetos.dll
